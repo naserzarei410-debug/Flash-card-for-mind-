@@ -1,0 +1,6 @@
+{
+  "name": "جعبه لایتنر کلاسیک",
+  "description": "یک جعبه یادگیری لایتنر و فلش‌کارت انکی به سبک اصیل کلاسیک به همراه تلفظ صوتی و سازنده هوشمند کارت با هوش مصنوعی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
